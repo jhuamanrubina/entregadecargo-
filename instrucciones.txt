@@ -1,0 +1,4 @@
+ejecutar  los siguientes comandos 
+python -m pip install -r requirements.txt ->instalar dependencias  solo la primera vez 
+python -m streamlit run app.py --server.address 0.0.0.0 --server.port 8501 ->correr  la app a nivel local
+abres el navegador y pones http://TU_IP_LOCAL:8501
